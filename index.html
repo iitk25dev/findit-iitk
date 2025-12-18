@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FindIt@IITK</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="topbar">
+  <div class="logo">FindIt@IITK</div>
+  
+  
+  <input type="text" id="searchInput" class="search-bar"
+       placeholder="Search lost or found items...">
+
+       <!-- <div class="search-bar"><i class="fa-solid fa-magnifying-glass"></i></div>
+        -->
+  <!-- <input type="text" id="searchInput" class="search-bar"
+         placeholder="Search lost or found items..." >
+    <i class="fa-solid fa-magnifying-glass"></i> -->
+  <div class="right-header">
+    <span id="userName" class="hidden">Hello, Tanishk</span>
+    <button id="signinBtn">Sign In</button>
+    <!-- <button id="postItemBtn" class="post-btn">+ Post</button> -->
+
+    <div class="menu-btn" id="menuBtn">☰</div>
+  </div>
+</header>
+
+<!-- ACTION PANEL
+<div class="action-panel">
+  <div class="action-text">
+    📦 Lost something or found an item?
+  </div>
+  <button id="postItemBtn" class="post-btn">
+    + Post Item
+  </button>
+</div> -->
+
+<!-- ACTION PANEL -->
+<div class="action-panel">
+  <div class="action-text">
+    📦 Lost something or found an item?
+  </div>
+  <button id="postItemBtn" class="post-btn">
+    + Post Item
+  </button>
+</div>
+
+
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+  <a href="#">My Posts</a>
+  <a href="#">Leaderboard</a>
+  <a href="#" id="logoutBtn">Logout</a>
+</div>
+
+<!-- local storage -->
+
+<!-- <div style="margin-top:90px; padding: 0 20px;">
+  <button onclick="addDummyItem()" 
+          style="padding:10px 20px; border:none; border-radius:20px;
+                 background:#45CB85; color:white; cursor:pointer;">
+    + Add Test Item
+  </button>
+</div> -->
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <label for="statusFilter">Filter:</label>
+  <select id="statusFilter">
+    <option value="all">All</option>
+    <option value="lost">Lost</option>
+    <option value="found">Found</option>
+  </select>
+</div>
+
+
+<!-- MAIN CONTENT -->
+<main class="items-container" id="itemsContainer">
+
+    
+    
+
+
+</main>
+
+<!-- FOOTER -->
+<!-- <footer>
+  <p><strong>FindIt@IITK</strong> – Helping IIT Kanpur students recover lost items</p>
+  <p>© 2025 Student Project | IIT Kanpur</p>
+</footer> -->
+
+<script src="script.js"></script>
+
+<!-- SIGN IN MODAL -->
+<div class="modal hidden" id="signinModal">
+  <div class="modal-content">
+    <h2>Sign In</h2>
+
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="text" id="roll" placeholder="Roll Number" required>
+    <input type="text" id="branch" placeholder="Branch" required>
+    <input type="number" id="year" placeholder="Year" required>
+    <input type="email" id="email" placeholder="IITK Email ID " required>
+
+    <div class="modal-actions">
+  <button id="submitSignin">Sign In</button>
+  <button id="cancelSignin" class="cancel-btn">Cancel</button>
+</div>
+
+  </div>
+</div>
+
+<!-- POST ITEM MODAL -->
+<div class="modal hidden" id="postModal">
+  <div class="modal-content">
+    <h2>Post Lost / Found Item</h2>
+
+    <select id="itemStatus">
+      <!-- <option value="">Lost / Found</option> -->
+      <option value="lost">Lost</option>
+      <option value="found">Found</option>
+    </select>
+
+    <input type="file" id="itemImage" accept="image/*">
+
+    <textarea id="itemDesc" placeholder="Item description"></textarea>
+
+    <input type="text" id="itemContact" placeholder="Contact details">
+
+    <!-- <input type="text" id="itemLocation" placeholder="Retu"> -->
+
+    <input type="text" id="itemExactLocation"
+           placeholder="Where exactly found / lost (e.g. Hall 3, Library)">
+
+    <input type="date" id="itemDate">
+
+    <input type="time" id="itemTime">
+
+    <div class="modal-actions">
+      <button id="submitPost">Post Item</button>
+      <button id="cancelPost" class="cancel-btn">Cancel</button>
+    </div>
+  </div>
+</div>
+  
+<!-- FILTER BAR -->
+<!-- <div class="filter-bar">
+  <label for="statusFilter">Filter:</label>
+  <select id="statusFilter">
+    <option value="all">All</option>
+    <option value="lost">Lost</option>
+    <option value="found">Found</option>
+  </select>
+</div> -->
+
+
+<!-- <footer class="footer">
+  <div class="footer-container">
+
+    ABOUT US -->
+    <!-- <div class="footer-section">
+      <h3>About Us</h3>
+      <p>
+        IIT Kanpur Lost & Found is a student-driven platform designed
+        to help students report and recover lost or found items
+        across the campus in a simple and reliable way.
+      </p>
+    </div> -->
+
+    <!-- RULES -->
+    <!-- <div class="footer-section">
+      <h3>Rules & Guidelines</h3>
+      <ul>
+        <li>Post only genuine lost or found items.</li>
+        <li>Remove your post once the item is returned.</li>
+        <li>Do not misuse contact details.</li>
+        <li>Respect privacy of others.</li>
+      </ul>
+    </div> -->
+
+     <!-- CONTACT US -->
+<!-- <div class="footer-section">
+  <h3>Contact Us</h3>
+  <p>
+    📧 Email: supportlostfound@gmail.com<br>
+    📍 Location: IIT Kanpur Campus <br>
+    ⏰ Available: 9:00 AM – 6:00 PM
+  </p>
+</div> -->
+
+    
+    <!-- DEVELOPED BY -->
+    <!-- <div class="footer-section">
+      <h3>Developed By</h3>
+      <p>
+        Y25 <br>
+        Student, IIT Kanpur <br>
+        Built using HTML, CSS & JavaScript
+      </p>
+    </div>
+
+  </div> -->
+
+  <!-- COPYRIGHT -->
+  <!-- <div class="footer-bottom">
+    © 2025 IIT Kanpur Lost & Found. All rights reserved.
+  </div>
+</footer>  -->
+
+<footer class="site-footer">
+  <div class="footer-top">
+
+    <!-- ABOUT US -->
+    <div class="footer-col">
+      <h3>About Us</h3>
+      <p>
+        IIT Kanpur Lost & Found is a student-driven platform designed
+        to help students report and recover lost or found items
+        across the campus in a simple and reliable way.
+      </p>
+    </div>
+
+    <!-- RULES -->
+    <div class="footer-col">
+      <h3>Rules & Guidelines</h3>
+      <ul>
+        <li>Post only genuine lost or found items.</li>
+        <li>Remove your post once the item is returned.</li>
+        <li>Do not misuse contact details.</li>
+        <li>Respect privacy of others.</li>
+      </ul>
+    </div>
+
+    <!-- CONTACT US -->
+    <div class="footer-col">
+      <h3>Contact Us</h3>
+      <p>📧 Email: supportlostfound@gmail.com</p>
+      <p>📍 Location: IIT Kanpur Campus</p>
+      <p>⏰ Available: 9:00 AM – 6:00 PM</p>
+    </div>
+
+    <!-- DEVELOPED BY -->
+    <div class="footer-col">
+      <h3>Developed By</h3>
+      <p>Y25</p>
+      <p>Student, IIT Kanpur</p>
+      <p>Built using HTML, CSS & JavaScript</p>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    © 2025 IIT Kanpur Lost & Found. All rights reserved.
+  </div>
+
+  <!-- IMAGE PREVIEW MODAL -->
+<div id="imageModal" class="image-modal hidden">
+  <span id="closeImageModal">&times;</span>
+  <img id="modalImage" alt="Preview">
+</div>
+
+
+</body>
+</html>
